@@ -1,0 +1,70 @@
+## The SuperShields scripting API
+
+The scripting API functionality available to Lua scripts consists of a few standard Lua libraries (as implemented in [gopher-lua](https://github.com/yuin/gopher-lua)) plus a couple of SuperShields-specific things.
+
+*Note that `require` is disabled in the scripts. I.e. all the libraries you have access to have already been loaded for you when the script starts executing*
+
+Standard libraries:
+
+- [math](http://lua-users.org/wiki/MathLibraryTutorial)
+
+Libraries imported from [https://github.com/vadv/gopher-lua-libs](https://github.com/vadv/gopher-lua-libs):
+
+- [http](https://github.com/vadv/gopher-lua-libs/tree/master/http)
+- [json](https://github.com/vadv/gopher-lua-libs/tree/master/json)
+- [time](https://github.com/vadv/gopher-lua-libs/tree/master/time)
+
+SuperShields-specific:
+
+- `print()` takes one or more string arguments and will print those, separated by tabs and ended with a newline. The output will end up in the script test window/tab, allowing you to print out debugging information while testing your scripts
+
+- `write()` does the same thing as print, but does not add any tabs or newlines
+
+- `get_metadata()` returns the badge metadata that was configured in the badge config editor. A static text badge will usually have its appearance defined there and have a Lua script that just does `function query() return get_metadata() end`
+
+- `html`
+
+  - `html.escape_string()` HTML-escapes a string. It uses the Go [html.EscapeString](https://pkg.go.dev/html#EscapeString)
+
+  - `html.unescape_string()` HTML-unescapes a string. It uses the Go [html.UnescapeString](https://pkg.go.dev/html#UnescapeString)
+
+- `github` If the badge is associated with a Github repository, the github.* functions can be used to get information about it
+
+  - `github.repo_name()` returns the name of the associated Github repo
+
+  - `github.owner_name()` returns the Github username of the owner of the associated repo
+
+  - `github.access_token()` returns the installation access token that can be used to fetch information about the repo (if it is private)
+
+  - `github.repo_id()` returns the numerical ID of the associated Github repo
+
+  - `github.owner_id()` returns the numerical ID of the Github user that owns the associated repo
+
+  - `github.installation_id()` returns the numerical ID of the Github app installation
+
+- `misc`
+
+  - `misc.int_format()` takes an integer argument and returns it as a string, formatted like this: `893`, `8.9k`, `89k`, `893k`, `8.9M`, etc
+
+  - `misc.byte_format()` takes an integer argument and returns it as a string representing an amount of data, like: `893`, `8.7k`, `87.2k`
+
+- `color` contains a bunch of color constants (strings)
+
+  - `color.brightgreen` = `#4c1`
+  - `color.green` = `97ca00`
+  - `color.yellowgreen` = `#a4a61d`
+  - `color.yellow` = `#dfb317`
+  - `color.orange` = `#fe7d37`
+  - `color.red` = `#e05d44`
+  - `color.blue` = `#007ec6`
+  - `color.lightgrey`= `#9f9f9f`
+  - `color.success` = `#4c1`
+  - `color.important` = `#fe7d37`
+  - `color.critical` = `#e05d44`
+  - `color.informational` = `#007ec6`
+  - `color.inactive` = `#9f9f9f`
+  - `color.blueviolet` = `blueviolet`
+
+
+
+
