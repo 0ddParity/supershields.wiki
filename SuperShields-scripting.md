@@ -4,17 +4,17 @@ The scripting API functionality available to Lua scripts consists of a few stand
 
 *Note that `require` is disabled in the scripts. I.e. all the libraries you have access to have already been loaded for you when the script starts executing*
 
-Standard libraries:
+### Standard libraries:
 
 - [math](http://lua-users.org/wiki/MathLibraryTutorial)
 
-Libraries imported from [https://github.com/vadv/gopher-lua-libs](https://github.com/vadv/gopher-lua-libs):
+### Libraries imported from [https://github.com/vadv/gopher-lua-libs](https://github.com/vadv/gopher-lua-libs):
 
 - [http](https://github.com/vadv/gopher-lua-libs/tree/master/http)
 - [json](https://github.com/vadv/gopher-lua-libs/tree/master/json)
 - [time](https://github.com/vadv/gopher-lua-libs/tree/master/time)
 
-SuperShields-specific:
+### SuperShields-specific:
 
 - `print()` takes one or more string arguments and will print those, separated by tabs and ended with a newline. The output will end up in the script test window/tab, allowing you to print out debugging information while testing your scripts
 
@@ -46,24 +46,24 @@ SuperShields-specific:
 
   - `misc.int_format()` takes an integer argument and returns it as a string, formatted like this: `893`, `8.9k`, `89k`, `893k`, `8.9M`, etc
 
-  - `misc.byte_format()` takes an integer argument and returns it as a string representing an amount of data, like: `893`, `8.7k`, `87.2k`
+  - `misc.byte_format()` takes an integer argument and returns it as a string representing an amount of data, like: `893`, `8.7k`, `87.2k`. Similar to int_format() above, misc_format() uses 1024 bytes = 1k, 1024k = 1M, and so on.
 
 - `color` contains a bunch of color constants (strings)
 
-  - `color.brightgreen` = `#4c1`
-  - `color.green` = `97ca00`
-  - `color.yellowgreen` = `#a4a61d`
-  - `color.yellow` = `#dfb317`
-  - `color.orange` = `#fe7d37`
-  - `color.red` = `#e05d44`
-  - `color.blue` = `#007ec6`
-  - `color.lightgrey`= `#9f9f9f`
-  - `color.success` = `#4c1`
-  - `color.important` = `#fe7d37`
-  - `color.critical` = `#e05d44`
-  - `color.informational` = `#007ec6`
-  - `color.inactive` = `#9f9f9f`
-  - `color.blueviolet` = `blueviolet`
+  - `color.brightgreen` = "#4c1"
+  - `color.green` = "97ca00"
+  - `color.yellowgreen` = "#a4a61d"
+  - `color.yellow` =`"#dfb317"
+  - `color.orange` = "#fe7d37"
+  - `color.red` = "#e05d44"
+  - `color.blue` = "#007ec6"
+  - `color.lightgrey`= "#9f9f9f"
+  - `color.success` = "#4c1"
+  - `color.important` = "#fe7d37"
+  - `color.critical` = "#e05d44"
+  - `color.informational` = "#007ec6"
+  - `color.inactive` = "#9f9f9f"
+  - `color.blueviolet` = "blueviolet"
 
 
 
