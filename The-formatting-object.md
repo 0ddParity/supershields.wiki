@@ -69,6 +69,62 @@ The return value from `query()` should be a Lua table containing all the formatt
           text = "World!",
           show = true
        }
+    }
 
+### Formatting object members:
+
+- `object.layout` is a string that determines the basic type of badge. Currently there are only two types: "standard" and "social"
+
+- `object.cornerradius` is a numeric value describing the roundness of the corners of the badge (higher=rounder). Values should be between 0 and 15 (above 15 produces undefined results...)
+
+- `object.linkurl` is an HTTP URL that users will end up on if they click the badge
+
+- `object.fetch_interval` is a numeric value describing how often a smart badge should poll supershields.io for new data AND it is also used as the HTTP cache max-age (unless the value is lower than your SuperShields account level allows, in which case that number is used as the HTTP cache max-age instead). For smart badges the `fetch_interval` is only a starting value - the actual value will be adjusted dynamically depending on how often data for the badge is updated.
+
+- `object.min_fetch_interval` is a numeric value that sets a lower limit for how small the `fetch_interval` can get when it gets adjusted dynamically by a smart badge. Like `fetch_interval`, if you set this value lower than your account level permits, the lowest value allowed for your account level will be used instead.
+
+- `object.left_right_margin` is a numeric value describing how big the space between the left and right parts of a badge should be. For "standard" layout badges, this margin is typically zero, while for "social" layout badges, it is usually 10.
+
+- `object.border` is an object (Lua table) describing the border around the badge, if there is one:
+
+  - `object.border.color` is a string with the color of the border
+
+  - `object.border.width` is a numeric value describing the width of the border
+
+- `object.left` is an object (Lua table) describing the left part of the badge:
+
+  - `object.left.bgcolor` is a string describing the background color of the left side of the badge
+
+  - `object.left.textcolor` is a string describing the text color of the text on the left side of the badge
+
+  - `object.left.shadowcolor` is a string describing the color of the text shadow on the left side of the badge
+
+  - `object.left.text` is a string containing the text that should be displayed on the left side of the badge
+
+  - `object.left.show` is a boolean that determines if the whole left side of the badge should be rendered or not
+
+  - `object.left.pre_text_image` is an object (Lua table) describing an image that should be rendered before (to the left of) any text on the left side of the badge
+
+    - `object.left.pre_text_image.x` is a numeric value describing the x-offset of the image (used to adjust image position)
+
+    - `object.left.pre_text_image.y` is a numeric value describing the y-offset of the image (used to adjust image position)
+
+    - `object.left.pre_text_image.width` is a numeric value describing how wide the image should be when rendered
+
+    - `object.left.pre_text_image.height` is a numeric value describing how tall the image should be when rendered
+
+    - `object.left.pre_text_image.data` is the base64-encoded image data, or a URL to where the image is located
+
+  - `object.left.post_text_image` is an object (Lua table) describing an image that should be rendered after (to the right of) any text on the left side of the badge
+
+    - `object.left.post_text_image.*` see `object.left.pre_text_image` members
+
+  - `object.left.border` is an object (Lua table) describing the border around the left side of the badge, if there is such a border
+
+    - `object.left.border.*` see `object.left.border` members
+
+- `object.right` is an object (Lua table) describing the right part of the badge
+
+  - `object.right.*` see `object.left` members
 
 
