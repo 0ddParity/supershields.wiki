@@ -4,7 +4,7 @@ When SuperShields gets a request from a client who wants to load an SVG badge, i
 
 The return value from the query() function should be a badge formatting object, in the form of a Lua table. The information in this object will then be used by the server to render the actual SVG code that is returned to the client.
 
-See the [Badge formatting object]
+See the [Badge formatting object](https://github.com/0ddParity/supershields/wiki/The-formatting-object)
 
 ## The SuperShields scripting API
 
