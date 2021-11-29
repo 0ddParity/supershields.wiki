@@ -1,3 +1,11 @@
+## General about scripting
+
+When SuperShields gets a request from a client who wants to load an SVG badge, it will load the Lua script associated with the badge and then call the query() function defined in the script code (not having a query() function results in an error when someone tries to load the badge).
+
+The return value from the query() function should be a badge configuration object, in the form of a Lua table. The information in this object will then be used by the server to render the actual SVG code that is returned to the client.
+
+Look at
+
 ## The SuperShields scripting API
 
 The scripting API functionality available to Lua scripts consists of a few standard Lua libraries (as implemented in [gopher-lua](https://github.com/yuin/gopher-lua)) plus a couple of SuperShields-specific things.
