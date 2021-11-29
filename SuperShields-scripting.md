@@ -1,8 +1,12 @@
 ## General about scripting
 
-When SuperShields gets a request from a client who wants to load an SVG badge, it will load the Lua script associated with the badge and then call the query() function defined in the script code (not having a query() function results in an error when someone tries to load the badge).
+When SuperShields gets a request from an HTTP client who wants to load an SVG badge, this happens:
 
-The return value from the query() function should be a badge formatting object, in the form of a Lua table. The information in this object will then be used by the server to render the actual SVG code that is returned to the client.
+1. SuperShields will load the Lua script associated with the badge
+
+2. it will then call the `query()` function defined in the script code (not having a query() function results in an error when someone tries to load the badge)
+
+3. the return value from the `query()` will then be used as formatting data by the server when it renders the actual SVG code that is returned to the HTTP client
 
 See the [The formatting object](https://github.com/0ddParity/supershields/wiki/The-formatting-object)
 
