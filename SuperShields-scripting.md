@@ -34,7 +34,7 @@ The scripting API functionality available to Lua scripts consists of a few stand
 
   - `github.owner_name()` returns the Github username of the owner of the associated repo
 
-  - `github.access_token()` returns the installation access token that can be used to fetch information about the repo (if it is private)
+  - `github.access_token()` returns the installation access token that can be used to fetch information about the repo (if it is private). You can create a badge from one of the Github templates and then look at its Lua script, to get an example of how to use the access token.
 
   - `github.repo_id()` returns the numerical ID of the associated Github repo
 
