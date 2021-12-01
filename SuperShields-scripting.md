@@ -8,7 +8,7 @@ When SuperShields gets a request from an HTTP client who wants to load an SVG ba
 
 3. the return value from `query()` will then be used as the configuration for the badge. It is a Lua object and includes formatting data the server then uses when it renders the actual SVG code that is returned to the HTTP client
 
-See the [The configuration object](https://github.com/0ddParity/supershields/wiki/The-configuration-object)
+See the [The configuration object](https://github.com/0ddParity/supershields/wiki/The-configuration-object) for more info on the object `query()` should return.
 
 ## The SuperShields scripting API
 
