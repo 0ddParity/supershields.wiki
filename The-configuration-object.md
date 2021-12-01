@@ -1,11 +1,11 @@
-The formatting object is an object/data structure containing formatting information for a badge. It is used by the SuperShields server to render the SVG data for the badge.
+The configuration object is an object/data structure containing configuration (mostly formatting) information for a badge. It is used by the SuperShields server to render the SVG data for the badge.
 
-When the SuperShields server gets an HTTP request from a client for a badge, it loads the Lua script for that badge and then calls the `query()` function defined in the script. The return value from the `query()` function is the formatting object, and determines what the SVG image returned to the client will look like.
+When the SuperShields server gets an HTTP request from a client for a badge, it loads the Lua script for that badge and then calls the `query()` function defined in the script. The return value from the `query()` function is the configuration object, and determines what the SVG image returned to the client will look like.
 
 The simplest form of query() function looks like this:
 
     function query()
-       return get_formatting()
+       return get_config()
     end
 
 The above function will just return the formatting for the badge as specified in the badge editor. This type of `query()` function is what you'll usually find in static text badges that has no dynamic data in them.
@@ -16,17 +16,17 @@ For all but static text badges, however, the more common type of script is one t
     function query()
        local curtime = time.unix()
        local timeStr, err = time.format(curtime, "15:04:05", "UTC")
-       local fmt = get_formatting()
-       fmt.right.text = timeStr
-       return fmt
+       local cfg = get_config()
+       cfg.right.text = timeStr
+       return cfg
     end
 
-## The formatting object
+## The configuration object
 
-The return value from `query()` should be a Lua table containing all the formatting required to render the badge. It is encouraged to use the return value from `get_formatting()` as a starting point as that will lessen the risk of forgetting to set some important attribute. Most of them have sane defaults though.
+The return value from `query()` should be a Lua table containing all the formatting required to render the badge. It is encouraged to use the return value from `get_config()` as a starting point as that will lessen the risk of forgetting to set some important attribute. Most of them have sane defaults though.
 
-    -- Example formatting object
-    local fmt = {
+    -- Example configuration object
+    local cfg = {
        layout = "standard",
        cornerradius = 3,
        linkurl = "https://example.com",
@@ -71,7 +71,7 @@ The return value from `query()` should be a Lua table containing all the formatt
        }
     }
 
-### Formatting object members:
+### Configuration object members:
 
 - `object.layout` is a string that determines the basic type of badge. Currently there are only two types: "standard" and "social"
 
