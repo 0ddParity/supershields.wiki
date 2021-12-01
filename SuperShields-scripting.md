@@ -6,9 +6,9 @@ When SuperShields gets a request from an HTTP client who wants to load an SVG ba
 
 2. it will then call the `query()` function defined in the script code (not having a query() function results in an error when someone tries to load the badge)
 
-3. the return value from the `query()` will then be used as formatting data by the server when it renders the actual SVG code that is returned to the HTTP client
+3. the return value from the `query()` will then be used as the configuration for the badge. It is a Lua object and includes formatting data the server then uses when it renders the actual SVG code that is returned to the HTTP client
 
-See the [The formatting object](https://github.com/0ddParity/supershields/wiki/The-formatting-object)
+See the [The configuration object](https://github.com/0ddParity/supershields/wiki/The-configuration-object)
 
 ## The SuperShields scripting API
 
@@ -32,7 +32,7 @@ The scripting API functionality available to Lua scripts consists of a few stand
 
 - `write()` does the same thing as print, but does not add any tabs or newlines
 
-- `get_metadata()` returns the badge metadata that was configured in the badge config editor. A static text badge will usually have its appearance defined there and have a Lua script that just does `function query() return get_metadata() end`
+- `get_config()` returns the badge configuration, including the formatting that was configured using the badge config editor. A static text badge will usually have its appearance defined there and have a Lua script that just does `function query() return get_config() end`
 
 - `html`
 
