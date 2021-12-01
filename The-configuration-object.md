@@ -48,7 +48,7 @@ The return value from `query()` should be a Lua table containing all the formatt
              y = 5,
              width = 25,
              height = 25,
-             data = "/images/logo.svg"
+             data = "https://supershields.io/images/logo.svg"
           },
           post_text_image = {
              x = 5,
