@@ -123,7 +123,7 @@ The return value from `query()` should be a Lua table containing all the formatt
 
     - `object.left.border.*` see `object.left.border` members
 
-- `object.right` is an object (Lua table) describing the right part of the badge. Its format is identical to object.left.
+- `object.right` is an object (Lua table) describing the right part of the badge. Its format is identical to `object.left`.
 
   - `object.right.*` see `object.left` members
 
