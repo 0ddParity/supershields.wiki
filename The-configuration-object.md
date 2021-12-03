@@ -85,13 +85,15 @@ The return value from `query()` should be a Lua table containing all the formatt
 
 - `object.left_right_margin` is a numeric value describing how big the space between the left and right parts of a badge should be. For "standard" layout badges, this margin is typically zero, while for "social" layout badges, it is usually 10.
 
-- `object.border` is an object (Lua table) describing the border around the badge, if there is one:
+- `object.border` is an object (Lua table) describing the border around the badge (NOTE: only used for "standard" layout badges):
 
   - `object.border.color` is a string with the color of the border
 
   - `object.border.width` is a numeric value describing the width of the border
 
 - `object.left` is an object (Lua table) describing the left part of the badge:
+
+  - `object.left.border` is an object (Lua table) describing the border of the left side of the badge (NOTE: only used for "social" layout badges). See `object.border` above for information about object members.
 
   - `object.left.bgcolor` is a string describing the background color of the left side of the badge
 
