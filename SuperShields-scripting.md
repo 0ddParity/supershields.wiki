@@ -40,7 +40,9 @@ The scripting API functionality available to Lua scripts consists of a few stand
 
   - `html.unescape_string()` HTML-unescapes a string. It uses the Go [html.UnescapeString](https://pkg.go.dev/html#UnescapeString)
 
-- `github` If the badge is associated with a Github repository, the github.* functions can be used to get information about it
+- `github` 
+
+If the badge is associated with a Github repository, the github.* functions can be used to get information about it
 
   - `github.repo_name()` returns the name of the associated Github repo
 
