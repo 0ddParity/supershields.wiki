@@ -58,9 +58,22 @@ If the badge is associated with a Github repository, the github.* functions can 
 
 - `misc`
 
-  - `misc.int_format()` takes an integer argument and returns it as a string, formatted like this: `893`, `8.9k`, `89k`, `893k`, `8.9M`, etc
+  - `misc.int_format()` takes an integer argument and returns it as a string, formatted like this: 
+    - misc.int_format(893)=`893`
+    - misc.int_format(8930)=`8.9k`
+    - misc.int_format(89300)=`89k`
+    - misc.int_format(893000)=`893k`
+    - misc.int_format(8930000)=`8.9M`
+    - misc.int_format(89300000)=`89M`
+    - etc.
 
-  - `misc.byte_format()` takes an integer argument and returns it as a string representing an amount of data, like: `893`, `8.7k`, `87.2k`. Similar to int_format() above, misc_format() uses 1024 bytes = 1k, 1024k = 1M, and so on.
+  - `misc.byte_format()` takes an integer argument and returns it as a string representing an amount of data, like: 
+    - misc.byte_format(893)=`893`
+    - misc.byte_format(8930)=`8.7k` (8930/1024)
+    - misc.byte_format(89300)=`87.2k`
+    - misc.byte_format(893000)=`872k`
+    - misc.byte_format(8930000)=`8.5M` (8930000/1024/1024)
+    - etc.
 
 - `color` contains a bunch of color constants (strings)
 
