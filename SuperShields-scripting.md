@@ -2,11 +2,11 @@
 
 When SuperShields gets a request from an HTTP client who wants to load an SVG badge, this happens:
 
-1. SuperShields will load the Lua script associated with the badge
+1. SuperShields will fire off an AWS Lambda instance and use it to execute the Lua script associated with the badge
 
-2. it will then call the `query()` function defined in the script code (not having a query() function results in an error when someone tries to load the badge)
+2. The `query()` function defined in the script code gets executed (not having a query() function results in an error when someone tries to load the badge)
 
-3. the return value from `query()` should be a Lua object containing formatting data the server will then use when it renders the actual SVG code that is returned to the HTTP client
+3. The return value from `query()` should be a [configuration object](https://github.com/0ddParity/supershields/wiki/The-configuration-object) - i.e. a Lua object containing formatting data the server will then use when it renders the actual SVG code that is returned to the HTTP client
 
 See the [The configuration object](https://github.com/0ddParity/supershields/wiki/The-configuration-object) for more info on the object `query()` should return.
 
