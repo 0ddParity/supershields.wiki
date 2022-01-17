@@ -77,7 +77,6 @@ If the badge is associated with a Github repository, the github.* functions can 
   - ![#e05d44](https://via.placeholder.com/15/e05d44/000000?text=+) `color.critical` = "#e05d44" 
   - ![#007ec6](https://via.placeholder.com/15/007ec6/000000?text=+) `color.informational` = "#007ec6" 
   - ![#9f9f9f](https://via.placeholder.com/15/9f9f9f/000000?text=+) `color.inactive` = "#9f9f9f" 
-  - ![#blueviolet](https://via.placeholder.com/15/blueviolet/000000?text=+) `color.blueviolet` = "blueviolet" 
 
 
 
