@@ -79,7 +79,7 @@ The return value from `query()` should be a Lua table containing all the formatt
 
 - `object.linkurl` is an HTTP URL that users will end up on if they click the badge
 
-- `object.fetch_interval` is a numeric value describing how often a smart badge should poll supershields.io for new data AND it is also used as the HTTP cache max-age (unless the value is lower than your SuperShields account level allows, in which case that number is used as the HTTP cache max-age instead). For smart badges the `fetch_interval` is only a starting value - the actual value will be adjusted dynamically depending on how often data for the badge is updated.
+- `object.fetch_interval` is a numeric value describing how often a smart badge should poll supershields.io for new data AND it is also used as the HTTP cache max-age (unless the value is lower than your SuperShields account level allows, in which case the lowest allowed number is used instead). For smart badges the `fetch_interval` is only a starting value - the actual value will be adjusted dynamically depending on how often data for the badge is updated.
 
 - `object.min_fetch_interval` is a numeric value that sets a lower limit for how small the `fetch_interval` can get when it gets adjusted dynamically by a smart badge. Like `fetch_interval`, if you set this value lower than your account level permits, the lowest value allowed for your account level will be used instead.
 
