@@ -64,20 +64,20 @@ If the badge is associated with a Github repository, the github.* functions can 
 
 - `color` contains a bunch of color constants (strings)
 
-  - `color.brightgreen` = "#4c1"
-  - `color.green` = "97ca00"
-  - `color.yellowgreen` = "#a4a61d"
-  - `color.yellow` =`"#dfb317"
-  - `color.orange` = "#fe7d37"
-  - `color.red` = "#e05d44"
-  - `color.blue` = "#007ec6"
-  - `color.lightgrey`= "#9f9f9f"
-  - `color.success` = "#4c1"
-  - `color.important` = "#fe7d37"
-  - `color.critical` = "#e05d44"
-  - `color.informational` = "#007ec6"
-  - `color.inactive` = "#9f9f9f"
-  - `color.blueviolet` = "blueviolet"
+  - ![#4c1](https://via.placeholder.com/15/4c1/000000?text=+) `color.brightgreen` = "#4c1" 
+  - ![#97ca00](https://via.placeholder.com/15/97ca00/000000?text=+) `color.green` = "97ca00" 
+  - ![#a4a61d](https://via.placeholder.com/15/a4a61d/000000?text=+) `color.yellowgreen` = "#a4a61d" 
+  - ![#dfb317](https://via.placeholder.com/15/dfb317/000000?text=+) `color.yellow` =`"#dfb317" 
+  - ![#fe7d37](https://via.placeholder.com/15/fe7d37/000000?text=+) `color.orange` = "#fe7d37" 
+  - ![#e05d44](https://via.placeholder.com/15/e05d44/000000?text=+) `color.red` = "#e05d44" 
+  - ![#007ec6](https://via.placeholder.com/15/007ec6/000000?text=+) `color.blue` = "#007ec6" 
+  - ![#9f9f9f](https://via.placeholder.com/15/9f9f9f/000000?text=+) `color.lightgrey`= "#9f9f9f" 
+  - ![#4c1](https://via.placeholder.com/15/4c1/000000?text=+) `color.success` = "#4c1" 
+  - ![#fe7d37](https://via.placeholder.com/15/fe7d37/000000?text=+) `color.important` = "#fe7d37" 
+  - ![#e05d44](https://via.placeholder.com/15/e05d44/000000?text=+) `color.critical` = "#e05d44" 
+  - ![#007ec6](https://via.placeholder.com/15/007ec6/000000?text=+) `color.informational` = "#007ec6" 
+  - ![#9f9f9f](https://via.placeholder.com/15/9f9f9f/000000?text=+) `color.inactive` = "#9f9f9f" 
+  - ![#blueviolet](https://via.placeholder.com/15/blueviolet/000000?text=+) `color.blueviolet` = "blueviolet" 
 
 
 
