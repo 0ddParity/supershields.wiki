@@ -1,6 +1,6 @@
-The configuration object is an object/data structure containing configuration (mostly formatting) information for a badge. It is used by the SuperShields server to render the SVG data for the badge.
+The configuration object is an object/data structure containing configuration (mostly formatting) information for a badge. It is used by the Supershields server to render the SVG data for the badge.
 
-When the SuperShields server gets an HTTP request from a client for a badge, it loads the Lua script for that badge and then calls the `query()` function defined in the script. The return value from the `query()` function is the configuration object, and determines what the SVG image returned to the client will look like.
+When the Supershields server gets an HTTP request from a client for a badge, it loads the Lua script for that badge and then calls the `query()` function defined in the script. The return value from the `query()` function is the configuration object, and determines what the SVG image returned to the client will look like.
 
 The simplest form of query() function looks like this:
 
