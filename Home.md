@@ -2,4 +2,5 @@
 <h1 align="center">SuperShields Docs</h1>
 
 - [SuperShields scripting](https://github.com/0ddParity/supershields/wiki/SuperShields-scripting)
+- [The Configuration Object](https://github.com/0ddParity/supershields/wiki/The-configuration-object)
 
