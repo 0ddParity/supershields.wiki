@@ -1,8 +1,8 @@
 ## General about scripting
 
-When SuperShields gets a request from an HTTP client who wants to load an SVG badge, this happens:
+When Supershields gets a request from an HTTP client who wants to load an SVG badge, this happens:
 
-1. SuperShields will fire off an AWS Lambda instance and use it to execute the Lua script associated with the badge
+1. Supershields will fire off an AWS Lambda instance and use it to execute the Lua script associated with the badge
 
 2. The `query()` function defined in the script code gets executed (not having a query() function results in an error when someone tries to load the badge)
 
@@ -10,9 +10,9 @@ When SuperShields gets a request from an HTTP client who wants to load an SVG ba
 
 See the [The configuration object](https://github.com/0ddParity/supershields/wiki/The-configuration-object) for more info on the object `query()` should return.
 
-## The SuperShields scripting API
+## The Supershields scripting API
 
-The scripting API functionality available to Lua scripts consists of a few standard Lua libraries (as implemented in [gopher-lua](https://github.com/yuin/gopher-lua)) plus a couple of SuperShields-specific things.
+The scripting API functionality available to Lua scripts consists of a few standard Lua libraries (as implemented in [gopher-lua](https://github.com/yuin/gopher-lua)) plus a couple of Supershields-specific things.
 
 *Note that `require` is disabled in the scripts. I.e. all the libraries you have access to have already been loaded for you when the script starts executing*
 
@@ -26,7 +26,7 @@ The scripting API functionality available to Lua scripts consists of a few stand
 - [json](https://github.com/vadv/gopher-lua-libs/tree/master/json)
 - [time](https://github.com/vadv/gopher-lua-libs/tree/master/time)
 
-### SuperShields-specific:
+### Supershields-specific:
 
 - `print()` takes one or more string arguments and will print those, separated by tabs and ended with a newline. The output will end up in the script test window/tab, allowing you to print out debugging information while testing your scripts
 
