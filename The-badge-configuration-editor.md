@@ -20,7 +20,7 @@ The badge configuration editor is used to configure the looks of a badge.
 
 ## What happens to the badge configuration?
 
-When a client fetches a badge SVG, Supershields will execute the `query()` function defined in the Lua script code associated with that particular badge. The `query()` function returns a [[configuration object|The configuration object]] that is then used to render the badge SVG. 
+When a client fetches a badge SVG, Supershields will execute the `query()` function defined in the Lua script code associated with that particular badge. The `query()` function should return a valid [[configuration object|The configuration object]] that is then used to render the badge SVG. 
 
 The default Lua script generated for e.g. a static text badge will just return the configuration that was defined using the badge configuration editor. It does this by using the built-in `get_config()` function:
 
