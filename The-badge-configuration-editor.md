@@ -18,6 +18,33 @@ The badge configuration editor is used to configure the looks of a badge.
 - **layout** is a toggle between two different layout options: "Standard" and "Github social"
 - **template** is a read-only field that just shows which template was used to create the badge
 
+## What happens to the badge configuration?
 
- 
+When a client fetches a badge SVG, Supershields will execute the `query()` function defined in the Lua script code associated with that particular badge. The `query()` function returns a [[configuration object|The configuration object]] that is then used to render the badge SVG. The Lua script can choose to 
+return the configuration that was defined in the badge configuration editor by using the built-in `get_config()` function, like this:
+
+    function query()
+        return get_config()
+    end
+
+The function `get_config()` returns a [[configuration object|The configuration object]] as defined in the badge configuration editor:
+
+    configuration_object = {
+        layout: [layout],
+        cornerradius: [cornerradius_l],
+        left: {
+            text: [text_l],
+            bgcolor: [bgcolor_l],
+            textcolor: [textcolor_l],
+            shadowcolor: [shadowcolor_l]
+        },
+        right {
+            text: [text_r],
+            bgcolor: [bgcolor_r],
+            textcolor: [textcolor_r],
+            shadowcolor: [shadowcolor_r]
+        },
+    }
+
+See [[The configuration object]] for more information. 
 
