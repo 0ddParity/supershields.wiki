@@ -10,7 +10,7 @@ The simplest form of query() function looks like this:
 
 The above function will just return the formatting for the badge as specified in the [[badge configuration editor|The badge configuration editor]]. This type of `query()` function is what you'll usually find in static text badges that has no dynamic data in them.
 
-For all but static text badges, however, the more common type of script is one that uses the badge editor configuration as a starting point, and then modifies it before returning it:
+For all but static text badges, however, the more common type of script is one that uses the configuration from the [[badge configuration editor|The badge configuration editor]] as a starting point, and then modifies it before returning it:
 
     -- A badge showing the current time
     function query()
