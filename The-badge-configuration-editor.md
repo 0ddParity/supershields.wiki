@@ -1,6 +1,23 @@
-The badge editor is used to configure the looks of a badge. 
+The badge configuration editor is used to configure the looks of a badge. 
 
-*Note that the configuration produced by the badge editor has to actually be used by the Lua script associated with the badge, or the configuration will not be used when rendering the badge. See [[Supershields scripting]] for more details.*
+*Note that the configuration produced by the badge configuration editor has to actually be used by the Lua script associated with the badge, or the configuration will not be used when rendering the badge. See [[Supershields scripting]] for more details.*
 
 <p align="center"><img src="https://supershields.io/images/badgeconfig.png" alt="Badge configuration editor"></img>The badge configuration editor</p>
+
+## Badge configuration editor options
+
+- **bgcolor_l** is the background color for the left side of the badge
+- **textcolor_l** is the color of the text on the left side
+- **shadowcolor_l** is the color of the text shadow on the left side
+- **text_l** is the actual text on the left side
+- **show_l** determines whether the whole left side of the badge should be rendered, or not
+
+- **bgcolor_r**, **textcolor_r**, ... are the same things but for the right side of the badge
+
+- **cornerradius** determines how rounded the corners of the badge should be. Can be set to zero (0) for a completely square badge, or up to 15 for a badge with very round corners
+- **layout** is a toggle between two different layout options: "Standard" and "Github social"
+- **template** is a read-only field that just shows which template was used to create the badge
+
+
+ 
 
