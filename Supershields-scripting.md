@@ -6,9 +6,9 @@ When Supershields gets a request from an HTTP client who wants to load an SVG ba
 
 2. The `query()` function defined in the script code gets executed (not having a query() function results in an error when someone tries to load the badge)
 
-3. The return value from `query()` should be a [configuration object](https://github.com/0ddParity/supershields/wiki/The-configuration-object) - i.e. a Lua object containing formatting data the server will then use when it renders the actual SVG code that is returned to the HTTP client
+3. The return value from `query()` should be a [[configuration object|The configuration object]] - i.e. a Lua object containing formatting data the server will then use when it renders the actual SVG code that is returned to the HTTP client
 
-See the [The configuration object](https://github.com/0ddParity/supershields/wiki/The-configuration-object) for more info on the object `query()` should return.
+See the [[The configuration object]] for more info on the object `query()` should return.
 
 ## The Supershields scripting API
 
