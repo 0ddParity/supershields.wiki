@@ -8,7 +8,7 @@ The simplest form of query() function looks like this:
        return get_config()
     end
 
-The above function will just return the formatting for the badge as specified in the [badge configuration editor](The badge configuration editor). This type of `query()` function is what you'll usually find in static text badges that has no dynamic data in them.
+The above function will just return the formatting for the badge as specified in the [[badge configuration editor|The badge configuration editor]]. This type of `query()` function is what you'll usually find in static text badges that has no dynamic data in them.
 
 For all but static text badges, however, the more common type of script is one that uses the badge editor configuration as a starting point, and then modifies it before returning it:
 
