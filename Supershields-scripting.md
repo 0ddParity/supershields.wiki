@@ -10,6 +10,14 @@ When Supershields gets a request from an HTTP client who wants to load an SVG ba
 
 See the [[The configuration object]] for more info on the object `query()` should return.
 
+### Caching
+
+Badges are cached using a CDN (Cloudflare). This makes delivery to many clients fast and scalable, but means badge updates are not instantaneous as the Lua code is only executed when a badge is fetched from the Supershields servers directly.
+
+The default is for the CDN to cache a badge 300 seconds (5 minutes) before getting a new copy from source. The HTTP Cache header will reflect this, making browsers keep from asking for new data unnecessarily often.
+
+Premium users may set a lower cache time for their badges by manipulating the `fetch_interval` and `min_fetch_interval` members of the [[configuration object|The configuration object]]. Free users can also change these values, but only set them to 300 (seconds) or more.
+
 ## The Supershields scripting API
 
 The scripting API functionality available to Lua scripts consists of a few standard Lua libraries (as implemented in [gopher-lua](https://github.com/yuin/gopher-lua)) plus a couple of Supershields-specific things.
