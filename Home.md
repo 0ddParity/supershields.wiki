@@ -6,3 +6,6 @@ Supershields provides nice-looking, programmable SVG status icons/badges that ca
 - [[Supershields scripting]]
 - [[The configuration object]]
 - [[The badge configuration editor]]
+***
+- Bugs or feature requests - [[Open an issue|https://github.com/0ddParity/supershields/issues]]
+
