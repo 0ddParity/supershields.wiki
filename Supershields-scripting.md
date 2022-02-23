@@ -50,7 +50,7 @@ The scripting API functionality available to Lua scripts consists of a few stand
 
 - `github` 
 
-If the badge is associated with a Github repository, the github.* functions can be used to get information about it
+If you installed the [[Github app|https://github.com/marketplace/supershields]] you may choose to associate new badges with one of your Github repositories. When you do that, the github.* functions can be used to get information about the repository
 
   - `github.repo_name()` returns the name of the associated Github repo
 
